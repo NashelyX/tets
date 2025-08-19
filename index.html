@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>examen</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="icon" href="https://icons.iconarchive.com/icons/iconarchive/childrens-book-animals/256/Butterfly-icon.png">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarExample" data-bs-
+offset="70" tabindex="0">
+    <nav id="navbarExample" class="navbar navbar-expand-lg navbar-light bg-light
+    fixed-top">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">examen</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle
+            navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link active"
+                href="#inicio">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link"
+                href="#servicios">Servicios</a></li>
+                <li class="nav-item"><a class="nav-link"
+                href="#productos">Productos</a></li>
+                <li class="nav-item"><a class="nav-link"
+                href="#contacto">Contacto</a></li>
+            </ul>
+        <div class="dropdown">
+        <a href="#" class="btn btn-secondary dropdown-toggle"
+        id="userDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+        Usuarios
+        </a>
+        <ul class="dropdown-menu dropdown-menu-end" aria-
+        labelledby="userDropdown">
+        <li><a class="dropdown-item" href="#">Perfil</a></li>
+        <li><a class="dropdown-item" href="#">Cerrar sesion</a></li>
+        </ul>
+        </div>
+        </div>
+    </div>
+    </nav>  
+    <div style="height: 70px;"></div>  
+    <div class="container mt-3">
+        <div class="alert alert-success alert-dismissible fade show" role="alert"
+        id="welcomeAlert">
+        Bienvenido a nuestra pangina.
+        
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-
+        label="Cerrar"></button>
+        
+        </div>
+        </div>
+        <div id="miCarrusel" class="carousel slide container mt-3" data-bs-
+            ride="carousel">
+
+            <div class="carousel-inner">
+            <div class="carousel-item active">
+            <img src="https://i.pinimg.com/originals/4b/4c/da/4b4cdabffc86c7fec06f62a06759ef7a.jpg" class="d-block w-100" alt="Imagen 1" />
+            </div>
+            <div class="carousel-item">
+            <img src="https://i.pinimg.com/736x/f1/c4/48/f1c448720ac57af42edd221555ac5909.jpg" class="d-block w-100" alt="Imagen 2" />
+            </div>
+            <div class="carousel-item">
+            <img src="https://i.pinimg.com/736x/f1/c4/48/f1c448720ac57af42edd221555ac5909.jpg" class="d-block w-100" alt="Imagen 3" />
+            </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-
+            target="#miCarrusel" data-bs-slide="prev">
+
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-
+            target="#miCarrusel" data-bs-slide="next">
+
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+            </button>
+            </div>
+            <section id="inicio" class="container my-5"></section>
+        
+            <h2>Tarjetas</h2>
+<div class="row">
+<div class="col-md-4 mb-3">
+<div class="card" style="width: 18rem;">
+<img src="https://i.pinimg.com/originals/4b/4c/da/4b4cdabffc86c7fec06f62a06759ef7a.jpg" class="card-img-top" alt="Card 1" />
+<div class="card-body">
+<h5 class="card-title">Card Uno</h5>
+<p class="card-text">Este es un texto descriptivo para la primera
+
+tarjeta.</p>
+
+<button class="btn btn-primary" type="button">Acción</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-3">
+<div class="card" style="width: 18rem;">
+<img src="https://i.pinimg.com/736x/f1/c4/48/f1c448720ac57af42edd221555ac5909.jpg" class="card-img-top" alt="Card 2" />
+<div class="card-body">
+<h5 class="card-title">Card Dos</h5>
+<p class="card-text">Esta tarjeta contiene información sobre el
+
+segundo elemento.</p>
+
+<button class="btn btn-primary" type="button">Acción</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-3">
+<div class="card" style="width: 18rem;">
+<img src="https://i.pinimg.com/474x/4f/d2/83/4fd283e1d867795bcd3bec7d2547a579.jpg" class="card-img-top" alt="Card 3" />
+<div class="card-body">
+<h5 class="card-title">Card Tres</h5>
+<p class="card-text">Descripción breve para la tercera
+
+tarjeta.</p>
+
+<button class="btn btn-primary" type="button">Acción</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="servicios" class="container my-5">
+    <h2>Preguntas Frecuentes (Acordeón)</h2>
+    <div class="accordion" id="faqAccordion">
+    <div class="accordion-item">
+    <h2 class="accordion-header" id="headingOne">
+        <button class="accordion-button" type="button" data-bs-
+toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-
+controls="collapseOne">
+
+¿Qué es Bootstrap?
+</button>
+</h2>
+
+<div id="collapseOne" class="accordion-collapse collapse show" aria-
+labelledby="headingOne" data-bs-parent="#faqAccordion">
+
+<div class="accordion-body">
+Bootstrap es un framework CSS para crear sitios web responsivos y
+
+estilizados fácilmente.
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header" id="headingTwo">
+
+<button class="accordion-button collapsed" type="button" data-bs-
+toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-
+controls="collapseTwo">
+
+¿Cómo funciona el sistema de grid?
+</button>
+</h2>
+
+<div id="collapseTwo" class="accordion-collapse collapse" aria-
+labelledby="headingTwo" data-bs-parent="#faqAccordion">
+
+<div class="accordion-body">
+El sistema de grid usa filas y columnas para dividir el contenido
+
+en diferentes tamaños y dispositivos.
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header" id="headingThree">
+
+<button class="accordion-button collapsed" type="button" data-bs-
+toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false"
+
+aria-controls="collapseThree">
+¿Bootstrap es gratuito?
+</button>
+</h2>
+
+<div id="collapseThree" class="accordion-collapse collapse" aria-
+labelledby="headingThree" data-bs-parent="#faqAccordion">
+
+<div class="accordion-body">
+Sí, Bootstrap es gratuito y de código abierto para cualquier tipo
+
+de proyecto.
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="productos" class="container my-5">
+    <h2>Botón con Contador</h2>
+    <button type="button" class="btn btn-primary">
+    Notificaciones <span class="badge bg-danger ms-2">5</span>
+    </button>
+    </section>
+    <section class="container my-5">
+        <h2>Dropdowns</h2>
+        <div class="btn-group me-3">
+        
+        <button type="button" class="btn btn-secondary dropdown-toggle" data-bs-
+        toggle="dropdown" aria-expanded="false">
+        
+        Menú Principal
+        </button>
+        <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">Acción 1</a></li>
+        <li><a class="dropdown-item" href="#">Acción 2</a></li>
+        <li><hr class="dropdown-divider" /></li>
+        <li><a class="dropdown-item" href="#">Acción 3</a></li>
+        </ul>
+        </div>
+        </section>
+        <section class="container my-5">
+            <h2>Modal</h2>
+            
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-
+            bs-target="#miModal">
+            
+            Abrir Modal
+            </button>
+            
+            <div class="modal fade" id="miModal" tabindex="-1" aria-
+            labelledby="miModalLabel" aria-hidden="true">
+            
+            <div class="modal-dialog">
+            <div class="modal-content">
+            <div class="modal-header">
+            <h5 class="modal-title" id="miModalLabel">Título del Modal</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"
+            
+            aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+        Este es el contenido del modal.
+        </div>
+        <div class="modal-footer">
+        
+        <button type="button" class="btn btn-secondary" data-bs-
+        dismiss="modal">Cerrar</button>
+        
+        <button type="button" class="btn btn-primary">Guardar
+        
+        Cambios</button>
+        </div>
+        </div>
+        </div>
+        </div>
+        </section>
+        <section class="container my-5">
+            <h2>Lista Grupal</h2>
+            <ul class="list-group">
+            <li class="list-group-item">Elemento 1</li>
+            <li class="list-group-item active" aria-current="true">Elemento
+            Activo</li>
+            <li class="list-group-item">Elemento 3</li>
+            
+            <li class="list-group-item disabled" tabindex="-1" aria-
+            disabled="true">Elemento Deshabilitado</li>
+            
+            </ul>
+            </section>
+            <section class="container my-5">
+                <h2>Paginación</h2>
+                <nav aria-label="Page navigation">
+                <ul class="pagination">
+                <li class="page-item disabled"><a class="page-link" href="#"
+                tabindex="-1">Anterior</a></li>
+                <li class="page-item"><a class="page-link" href="#">1</a></li>
+                <li class="page-item active" aria-current="page"><a class="page-link"
+                href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item"><a class="page-link" href="#">Siguiente</a></li>
+                </ul>
+                </nav>
+                </section>
+
+               <section class="container my-5">
+<h2>Offcanvas (Panel Lateral)</h2>
+<button class="btn btn-primary" type="button" data-bs-toggle="offcanvas"
+data-bs-target="#offcanvasExample" aria-controls="offcanvasExample">
+Abrir Panel Lateral
+</button>
+<div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample"
+aria-labelledby="offcanvasLabel">
+<div class="offcanvas-header">
+<h5 id="offcanvasLabel">Panel Lateral</h5>
+<button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+aria-label="Cerrar"></button>
+</div>
+<div class="offcanvas-body">
+Contenido dentro del panel lateral.
+</div>
+</div>
+</section>
+<section class="container my-5">
+    <h2>Toast (Notificación)</h2>
+    <button id="btnToast" class="btn btn-primary">Mostrar
+    Notificación</button>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    
+    <div id="miToast" class="toast" role="alert" aria-live="assertive" aria-
+    atomic="true">
+    
+    <div class="toast-header">
+    <strong class="me-auto">Sistema</strong>
+    <small>Hace un momento</small>
+    <button type="button" class="btn-close" data-bs-dismiss="toast"
+    aria-label="Cerrar"></button>
+    </div>
+    <div class="toast-body">Esta es una notificación toast.</div>
+    </div>
+    </div>
+    </section>
+    <section class="container my-5">
+        <h2>Spinner (Carga)</h2>
+        <div class="spinner-border" role="status" style="width: 3rem; height: 3rem;">
+            <span class="visually-hidden">Cargando...</span>
+            </div>
+            </div>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        
+        
+
+<section class="container my-5">
+<h2>Tooltip y Popover</h2>
+
+<button type="button" class="btn btn-secondary me-3" data-bs-
+toggle="tooltip" data-bs-placement="top" title="Tooltip encima">
+
+Tooltip
+</button>
+<button type="button" class="btn btn-secondary" data-bs-toggle="popover"
+title="Popover" data-bs-content="Este es el contenido del popover.">
+Popover
+</button>
+</section>
+<script
+src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+
+const tooltipTriggerList = document.querySelectorAll 
+('[data-bs-toggle="tooltip"]')
+
+tooltipTriggerList.forEach(tip => new bootstrap.Tooltip(tip))
+
+const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
+
+
+popoverTriggerList.forEach(pop => new bootstrap.Popover(pop))
+
+const toastTrigger = document.getElementById('btnToast')
+const toastElement = document.getElementById('miToast')
+const toast = new bootstrap.Toast(toastElement)
+toastTrigger.addEventListener('click', () => {
+toast.show()
+})
+</script>
+               
+            
+
+
+         </div> 
+         </div>
+        </div>
+    </div>
+    
+    </body>
+    </html>
